@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+
+    <style>
+        body {
+            font-family: Segoe UI;
+            margin: 0;
+            background: #f4f7f2
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 20px
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 15px
+        }
+
+            .gallery img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 6px
+            }
+        .videos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 25px
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 12px
+        }
+
+        button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px
+        }
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px
+        }
+    </style>
+
+    <script>function thanks(){alert("Feedback submitted successfully.");}</script>
+
+</head>
+
+<body>
+
+    <header><h1>Gallery and Resources</h1></header>
+
+    <div class="container">
+
+        <div class="gallery">
+            <img src="images/market.png" alt="Potato Market" />
+            <img src="images/training.png" alt="Farmers Training">
+            <img src="images/storage.png">
+        </div>
+
+        <h2>Educational Videos</h2>
+        <div class="videos">
+            <!-- iframe = frames requirement -->
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/7c_hzzlxe0A?si=YkSwnBBEh4IoeDkP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/skj_k4-5FN0?si=RQHlgt4L07SCnBTo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h2>Feedback Form</h2>
+
+        <form onsubmit="thanks(); return false;">
+            <label>Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Message</label>
+<textarea rows="4"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+
+    <footer>
+        Educational Website on Potato Farming in Kenya
+    </footer>
+
+</body>
+</html>
